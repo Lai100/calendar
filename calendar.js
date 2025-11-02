@@ -28,7 +28,7 @@ const calendar = {
             }
             return days;
         },
-        currentMonthYear() {
+        currentMonth() {
             return this.currentDate.toLocaleDateString(this.lang, { 
                 month: 'long', 
                 year: 'numeric' 
@@ -85,7 +85,7 @@ const calendar = {
             <div class="calendar-header">
                 <div class="navigation">
                     <button @click="changeMonth(false)" class="nav-btn">‹</button>
-                    <div>{{ currentMonthYear }}</div>
+                    <div>{{ currentMonth }}</div>
                     <button @click="changeMonth(true)" class="nav-btn">›</button>
                 </div>
             </div>
